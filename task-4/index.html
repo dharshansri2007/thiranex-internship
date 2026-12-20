@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Real-time Weather Dashboard built with async/await and the Fetch API using Open-Meteo REST APIs.">
+  <title>WeatherPulse | Live Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <p class="eyebrow">Task 4 &bull; Async JS &amp; REST APIs</p>
+      <h1>WeatherPulse</h1>
+    </header>
+
+    <form id="search-form" class="search-form" aria-label="Search weather by city">
+      <label for="city-input" class="sr-only">City name</label>
+      <input
+        type="text"
+        id="city-input"
+        placeholder="Enter city name (e.g., Chennai, London, Tokyo)"
+        autocomplete="off"
+        required
+      >
+      <button type="submit" class="btn-primary">Search</button>
+    </form>
+
+    <p id="status-message" class="status-message" role="status" aria-live="polite" hidden></p>
+
+    <section id="weather-card" class="weather-card" aria-label="Current weather details" hidden>
+      <div class="location-row">
+        <div>
+          <h2 id="city-name">--</h2>
+          <p id="weather-condition" class="condition">--</p>
+        </div>
+        <p id="temperature" class="temperature">--&deg;C</p>
+      </div>
+
+      <dl class="metrics-grid">
+        <div class="metric-box">
+          <dt>Humidity</dt>
+          <dd id="humidity">--%</dd>
+        </div>
+        <div class="metric-box">
+          <dt>Wind Speed</dt>
+          <dd id="wind-speed">-- km/h</dd>
+        </div>
+        <div class="metric-box">
+          <dt>Feels Like</dt>
+          <dd id="feels-like">--&deg;C</dd>
+        </div>
+        <div class="metric-box">
+          <dt>Today's Range</dt>
+          <dd id="temp-range">-- / --</dd>
+        </div>
+      </dl>
+
+      <p id="updated-at" class="updated-at">Updated --</p>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
