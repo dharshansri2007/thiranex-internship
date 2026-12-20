@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Sri Dharshan for freelance web development, AI/ML collaborations, or GDG community events.">
+  <meta name="author" content="Sri Dharshan">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Contact | Sri Dharshan">
+  <meta property="og:description" content="Send a message via an accessible, keyboard-navigable contact form.">
+  <meta property="og:type" content="website">
+  <title>Contact | Sri Dharshan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Sri Dharshan Home">SD.</a>
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section aria-labelledby="contact-heading">
+      <h1 id="contact-heading">Contact Me</h1>
+      <p>Have a project idea, collaboration, or question? Use the form below to reach out.</p>
+
+      <form action="#" method="post" aria-describedby="form-hint">
+        <p id="form-hint" class="meta">All fields marked with an asterisk (*) are required. Navigate using the Tab key.</p>
+
+        <fieldset>
+          <legend>Your Details</legend>
+
+          <div class="form-group">
+            <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="full-name"
+              name="full-name"
+              required
+              autocomplete="name"
+              placeholder="e.g., Arjun Kumar"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              autocomplete="email"
+              placeholder="e.g., arjun@example.com"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Inquiry Topic</label>
+            <select id="topic" name="topic">
+              <option value="freelance">Freelance Web Development</option>
+              <option value="collaboration">AI / Hackathon Collaboration</option>
+              <option value="community">GDG on Campus / Speaking</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message <span aria-hidden="true">*</span></label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              placeholder="Write your message here..."
+            ></textarea>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>&copy; 2026 Sri Dharshan. Built with semantic HTML5 and WCAG accessibility standards.</p>
+    </div>
+  </footer>
+</body>
+</html>
